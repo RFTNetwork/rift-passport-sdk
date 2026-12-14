@@ -1,0 +1,172 @@
+
+RIFT NETWORK SDK LICENSE
+Version 1.0 — December 14, 2026
+
+Copyright (c) 2026 RIFT Network.
+All rights reserved.
+
+1. DEFINITIONS
+
+"Licensor" means the lawful copyright holder(s)
+of the RIFT Passport SDK.
+
+"Software" means the RIFT Passport SDK, its
+source code, documentation, examples, tests,
+and associated materials covered by this License.
+
+"Commercial Use" means use primarily intended
+for commercial advantage, business operations,
+monetization, financial compensation, or the
+provision of commercial products or services.
+
+2. LIMITED LICENSE GRANT
+
+Subject to compliance with this License, the
+Licensor grants a limited, non-exclusive,
+non-transferable, non-sublicensable license to:
+
+- Inspect and study the Software.
+- Conduct non-commercial research.
+- Perform educational and local testing.
+- Evaluate integration with authorized RIFT APIs.
+- Modify local copies solely for permitted
+  evaluation and testing.
+
+3. COMMERCIAL USE AND PRODUCTION INTEGRATION
+
+Prior written authorization from the Licensor
+is required for:
+
+- Commercial use of the Software.
+- Production integration into third-party products.
+- Monetization of services using the Software.
+- Integration into commercial applications,
+  platforms, games, bots, or Web3 ecosystems.
+- Providing commercial services based on
+  the Software.
+- Selling, sublicensing, or commercially
+  distributing the Software.
+
+Public availability of the Software does not
+constitute commercial authorization.
+
+Commercial authorization may be subject to
+a separate written agreement, licensing fees,
+technical requirements, and applicable API terms.
+
+4. REDISTRIBUTION AND MODIFICATION
+
+Except as permitted by applicable law or
+GitHub's Terms of Service, redistribution,
+publication, or distribution of modified
+versions requires prior written authorization.
+
+Permitted copies must retain all applicable
+copyright notices and this License.
+
+5. INTELLECTUAL PROPERTY
+
+Ownership of the Software remains with its
+respective lawful copyright holders.
+
+No ownership rights are transferred under
+this License.
+
+This License does not grant access to or
+rights over proprietary RIFT Network systems,
+including:
+
+- RIFT Core application.
+- Telegram Mini App backend.
+- Mining and reward engines.
+- Internal identity verification systems.
+- Anti-abuse and anti-Sybil systems.
+- Administrative infrastructure.
+- Private allocation algorithms.
+- Confidential production infrastructure.
+
+Third-party materials remain subject to
+their respective licenses.
+
+6. BRAND AND TRADEMARK RIGHTS
+
+No trademark or branding rights are granted
+under this License.
+
+Use of the RIFT Network name, logo, or branding
+in a manner suggesting endorsement, affiliation,
+or official partnership requires prior written
+authorization.
+
+Accurate attribution and lawful descriptive
+references are not prohibited.
+
+7. API ACCESS AND SECURITY
+
+This License does not automatically grant
+access to restricted APIs, private credentials,
+production services, or confidential systems.
+
+Users must comply with applicable API access
+terms, security requirements, and privacy laws.
+
+Unauthorized access, credential misuse,
+security bypass, and fraudulent identity
+verification are prohibited.
+
+8. GITHUB PLATFORM RIGHTS
+
+Nothing in this License restricts rights
+expressly granted under GitHub's applicable
+Terms of Service, including permitted viewing
+and forking within the platform.
+
+Such platform rights do not constitute a
+separate commercial license.
+
+9. TERMINATION
+
+Permissions granted under this License
+terminate upon material violation of its terms,
+subject to applicable law.
+
+Upon termination, the user must discontinue
+unauthorized use of the Software.
+
+10. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT
+WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NON-INFRINGEMENT.
+
+11. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE
+LAW, THE LICENSOR SHALL NOT BE LIABLE FOR
+DAMAGES, LOSSES, CLAIMS, OR OTHER LIABILITIES
+ARISING FROM THE USE OF THE SOFTWARE.
+
+12. LICENSING AND PARTNERSHIP REQUESTS
+
+Commercial licensing, production integration,
+and partnership requests must be submitted
+through official RIFT Network channels.
+
+Official Website:
+https://riftapp.click
+
+Official GitHub:
+https://github.com/RFTNetwork
+
+Official Support:
+https://t.me/RFTSupport_bot
+
+13. RESERVATION OF RIGHTS
+
+All rights not expressly granted under this
+License are reserved by their respective
+lawful copyright holders.
+
+END OF LICENSE
